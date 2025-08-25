@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula de Front End Totvs</title>
+    <link rel="stylesheet" href="index.css" type="text/css" />
+        <script src="js/modal.js"></script>
+</head>
+
+<body>
+    <main>
+        <header id="cabecalho_pagina">
+            <nav id="menu">
+                <a href="#">Produtos</a>
+                <a href="#">Recursos</a>
+                <a href="#">Inspiração</a>
+                <a href="#">Preços</a>
+            </nav>
+            <nav id="logo">
+                <a href="#">
+                    <img src="images/figura1.png" alt="">
+                </a>
+            </nav>
+            <nav id="elementos">
+                <img src="images/figura4.png" alt="">
+                <button id="conectar" >Conectar</button>
+                <button id="cadastro" onclick="abrir_modal()">Cadastre-se Gratuitamente</button>
+            </nav>
+
+        </header>
+        <section id="container">
+            <section id="esquerda">
+                <h1>As lojas do Mailchimp já estão disponíveis</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi aperiam ipsum sapiente id molestiae
+                    labore!</p>
+                <button id="saiba_mais">Saiba Mais</button>
+            </section>
+            <section id="direita">
+                <div id="quadro">
+                    <img src="images/tres_pontinhos.png" alt="" id="pontinhos">
+                    <img src="images/carrinho.png" alt="" id="carrinho">
+                    <h3>Big Mood Spa</h3>
+                    <img src="images/figura2.png" alt="" id="figura2">
+                    <div id="big"></div>
+                    <div id="small">
+                        <header id="cart">Shopping Cart</header>
+                        <img src="images/figua3.png" alt="">
+                        <button id="checkout">Continue para o Checkout</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <div class="janela_escura">
+            <div class="modal">
+                <div class="fechar" onclick="fechar_modal()">X</div>
+                
+                <form>
+				<legend> <h2> Cadastre-se </h2> </legend>
+				<br />
+					<label>Digite seu nome: 
+					<input type="text" size="30" maxlength="30"  />
+					</label><br />
+					<label>Digite seu e-mail: 
+					<input type="mail" size="30" maxlength="30"  />
+					</label><br />
+					<label>Seu gênero: 
+					<select name="genero">
+						<option>masculino</option>
+						<option>feminino</option>
+						<option>outro</option>
+					</select>
+					</label><br />
+
+					<label>Digite sua senha:
+					<input type="password" size="8" />
+					</label>
+					<input type="submit" value="enviar" class="enviar" />
+				
+			</form>
+            </div>
+        </div>
+    </main>
+
+
+</body>
+
+</html>
